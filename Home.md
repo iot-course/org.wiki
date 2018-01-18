@@ -1,1 +1,1 @@
-Welcome to the docs wiki!
+![](https://goo.gl/nwoi8p)
