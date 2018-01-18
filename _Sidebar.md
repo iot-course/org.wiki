@@ -1,1 +1,3 @@
-
+- Architectural Model
+- Code Style Guide
+- Onboarding

@@ -1,56 +1,56 @@
-<svg width="938" height="49" viewBox="0 0 938 49" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="938" height="38" viewBox="0 0 938 38" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <title>footer</title>
 <desc>Created using Figma</desc>
-<g id="Canvas" transform="translate(7552 -3264)">
+<g id="Canvas" transform="translate(7552 -3274)">
 <g id="footer">
-<path d="M -7552 3264L -6614 3264L -6614 3312L -7552 3312L -7552 3264Z" fill="#FFFFFF" fill-opacity="0.01"/>
+<path d="M -7552 3274L -6614 3274L -6614 3311L -7552 3311L -7552 3274Z" fill="#FFFFFF" fill-opacity="0.01"/>
 <g id="@_wordyallen">
-<use xlink:href="#path0_fill" transform="translate(-6718 3286)" fill="#B6B8BA"/>
+<use xlink:href="#path0_fill" transform="translate(-6718 3285)" fill="#828282"/>
 </g>
 <g id="www.iot-engineering.life">
-<use xlink:href="#path1_fill" transform="translate(-7209 3286)" fill="#B6B8BA"/>
+<use xlink:href="#path1_fill" transform="translate(-7209 3285)" fill="#828282"/>
 </g>
 <g id="if_43-twitter_104461">
 <g id="Vector">
-<use xlink:href="#path2_fill" transform="translate(-6741 3286)" fill="#B6B8BA"/>
+<use xlink:href="#path2_fill" transform="translate(-6741 3285)" fill="#828282"/>
 </g>
 </g>
 <g id="gray_logo">
 <g id="Vector">
-<use xlink:href="#path3_fill" transform="translate(-7524.48 3286.08)" fill="#B6B8BA"/>
-<use xlink:href="#path4_fill" transform="translate(-7524.48 3286.08)" fill="#B6B8BA"/>
-<use xlink:href="#path5_fill" transform="translate(-7524.48 3286.08)" fill="#B6B8BA"/>
-<use xlink:href="#path6_fill" transform="translate(-7524.48 3286.08)" fill="#B6B8BA"/>
+<use xlink:href="#path3_fill" transform="translate(-7524.48 3285.08)" fill="#B6B8BA"/>
+<use xlink:href="#path4_fill" transform="translate(-7524.48 3285.08)" fill="#B6B8BA"/>
+<use xlink:href="#path5_fill" transform="translate(-7524.48 3285.08)" fill="#B6B8BA"/>
+<use xlink:href="#path6_fill" transform="translate(-7524.48 3285.08)" fill="#B6B8BA"/>
 </g>
 <g id="Vector">
-<use xlink:href="#path7_fill" transform="translate(-7546.56 3307.52)" fill="#B6B8BA"/>
-<use xlink:href="#path8_fill" transform="translate(-7546.56 3307.52)" fill="#B6B8BA"/>
-<use xlink:href="#path9_fill" transform="translate(-7546.56 3307.52)" fill="#B6B8BA"/>
-<use xlink:href="#path10_fill" transform="translate(-7546.56 3307.52)" fill="#B6B8BA"/>
+<use xlink:href="#path7_fill" transform="translate(-7546.56 3306.52)" fill="#B6B8BA"/>
+<use xlink:href="#path8_fill" transform="translate(-7546.56 3306.52)" fill="#B6B8BA"/>
+<use xlink:href="#path9_fill" transform="translate(-7546.56 3306.52)" fill="#B6B8BA"/>
+<use xlink:href="#path10_fill" transform="translate(-7546.56 3306.52)" fill="#B6B8BA"/>
 </g>
 <g id="Vector">
-<use xlink:href="#path11_fill" transform="translate(-7545.92 3280)" fill="#B6B8BA"/>
-<use xlink:href="#path12_fill" transform="translate(-7545.92 3280)" fill="#B6B8BA"/>
-<use xlink:href="#path13_fill" transform="translate(-7545.92 3280)" fill="#B6B8BA"/>
-<use xlink:href="#path14_fill" transform="translate(-7545.92 3280)" fill="#B6B8BA"/>
+<use xlink:href="#path11_fill" transform="translate(-7545.92 3279)" fill="#B6B8BA"/>
+<use xlink:href="#path12_fill" transform="translate(-7545.92 3279)" fill="#B6B8BA"/>
+<use xlink:href="#path13_fill" transform="translate(-7545.92 3279)" fill="#B6B8BA"/>
+<use xlink:href="#path14_fill" transform="translate(-7545.92 3279)" fill="#B6B8BA"/>
 </g>
 <g id="Vector">
-<use xlink:href="#path15_fill" transform="translate(-7552 3285.44)" fill="#B6B8BA"/>
-<use xlink:href="#path16_fill" transform="translate(-7552 3285.44)" fill="#B6B8BA"/>
-<use xlink:href="#path17_fill" transform="translate(-7552 3285.44)" fill="#B6B8BA"/>
-<use xlink:href="#path18_fill" transform="translate(-7552 3285.44)" fill="#B6B8BA"/>
+<use xlink:href="#path15_fill" transform="translate(-7552 3284.44)" fill="#B6B8BA"/>
+<use xlink:href="#path16_fill" transform="translate(-7552 3284.44)" fill="#B6B8BA"/>
+<use xlink:href="#path17_fill" transform="translate(-7552 3284.44)" fill="#B6B8BA"/>
+<use xlink:href="#path18_fill" transform="translate(-7552 3284.44)" fill="#B6B8BA"/>
 </g>
 <g id="Rectangle" filter="url(#filter0_d)">
-<use xlink:href="#path19_fill" transform="translate(-7548.8 3283.2)" fill="#D4D4D7"/>
+<use xlink:href="#path19_fill" transform="translate(-7548.8 3282.2)" fill="#D4D4D7"/>
 </g>
 <g id="Rectangle 2">
-<use xlink:href="#path20_fill" transform="translate(-7545.92 3286.08)" fill="#FFFFFF"/>
+<use xlink:href="#path20_fill" transform="translate(-7545.92 3285.08)" fill="#FFFFFF"/>
 </g>
 </g>
 </g>
 </g>
 <defs>
-<filter id="filter0_d" filterUnits="userSpaceOnUse" x="-7551" y="3283" width="30" height="30" color-interpolation-filters="sRGB">
+<filter id="filter0_d" filterUnits="userSpaceOnUse" x="-7551" y="3282" width="30" height="30" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 255 0"/>
 <feOffset dx="0" dy="2"/>
