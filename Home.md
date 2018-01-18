@@ -1,6 +1,6 @@
-![](https://goo.gl/EhqsMn)
+![](https://goo.gl/CY657T)
 
-# What is this wiki for ? 
+# What is this wiki for ?
 This wiki is a reference for the course. It contains three parts:
  - [A generic architecture of an IoT product]()
  - [Code Style Guide so everyone can read everyone else's code]()
