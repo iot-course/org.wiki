@@ -1,1 +1,1 @@
-# test
+![](assets/gray_logo.png) 
