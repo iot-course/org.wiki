@@ -1,2 +1,2 @@
 
-# ![](./assets/footer.svg)  
+# ![](assets/footer.svg)  
