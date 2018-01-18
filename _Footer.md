@@ -1,1 +1,2 @@
-![](assets/gray_logo.png) 
+
+# ![](assets/footer.svg)  
