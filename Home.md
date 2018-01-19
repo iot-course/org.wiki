@@ -1,4 +1,4 @@
-![](assets/banner.svg)
+![](https://goo.gl/VZnjjt)
 ----
 This wiki is a reference for the course. It contains three parts:
  - [A generic architecture of an IoT product](Architecture)
