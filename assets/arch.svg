@@ -333,7 +333,7 @@
       <use xlink:href="#k" transform="translate(714.7 896.9)"/>
       <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M696 859.7c13.3 10 21.7 10 26.6 10 8 0 18.7-10 26.7-10 5 0 13.3 0 26.7 10v50c-13.4-10-21.7-10-26.7-10-8 0-18.7 10-26.7 10-5 0-13.3 0-26.6-10z" fill="none"/>
     </a>
-    <a xlink:href="https://docs.aws.amazon.com/AmazonS3/latest/API/Welcome.html" target="_blank">
+    <a xlink:href="https://docs.aws.amazon.com/AmazonS3/latest/dev/Welcome.html" target="_blank">
       <path d="M1595 407.7c0 4.4-26.9 8-60 8s-60-3.6-60-8v-64c0-4.4 26.9-8 60-8s60 3.6 60 8z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
       <path d="M1595 343.7c0 4.4-26.9 8-60 8s-60-3.6-60-8" stroke="#95a8b1" stroke-width="2" fill="none"/>
       <use xlink:href="#l" transform="translate(1507 390.4)"/>
