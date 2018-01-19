@@ -1,0 +1,455 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:lucid="lucid" width="1470" height="894">
+  <g transform="translate(-145 -315.7)" lucid:page-tab-id="0_0">
+
+
+    <style>
+
+      a{cursor: pointer;}
+      a path:hover{
+        fill: #95a8b1;
+      }
+
+      defs path{
+        pointer-events: none;
+      }
+
+      .inner-line{
+        pointer-events: none;
+      }
+
+
+    </style>
+
+
+    <!-- devices -->
+    <path d="M219.5 717.7h-29c-2 0-3.5 1.7-3.5 3.8v48.3c0 2.1 1.5 3.9 3.5 3.9h29c2 0 3.5-1.8 3.5-3.9v-48.3c0-2.1-1.6-3.8-3.5-3.8zm-19.9 2.5h10.9c1 0 1.6 0 1.6.8 0 .7-.7.7-1.6.7h-10.9c-.9 0-1.6 0-1.6-.7s.8-.8 1.6-.8zm8.6 49.4H202c-.6 0-1.1-.6-1.1-1.4 0-.7.5-1.3 1.1-1.3h6.2c.7 0 1.2.6 1.2 1.3 0 .7-.5 1.4-1.2 1.4zm11-5.4h-28.4v-39.9h28.3v40z" fill="#95a8b1"/>
+    <path d="M238.3 520v-34.6c0-1.7-1.5-4.5-3.5-4.5h-59.6c-2 0-3.8 2.9-3.8 4.5V520c-6.7 7.2-6.4 7.2-6.4 7.2 0 2 1.8 3.6 4.2 3.6h71.6c2.4 0 4.2-1.7 4.2-3.6l-6.7-7.2zm-27.8 7.7H198c-.6 0-1.2-.3-1.2-.6l1.4-2.4c0-.3.5-.5 1.1-.5h10c.4 0 .9.2.9.5l1.6 2.4c0 .4-.6.6-1.3.6zm24.8-8h-61v-34c0-.8.9-1.9 1.7-1.9h57.8c.9 0 1.5 1.1 1.5 2v34z" fill="#95a8b1"/>
+    <path d="M696 890.7h-1v-2h1zm-81-106h-2v-1h2zm-379.8 268.2h-60.4c-1.8 0-3.3 1-3.3 2.4v12.2c0 1.3 1.4 2.4 3.3 2.4h60.4c1.8 0 3.3-1 3.3-2.4v-12.2c0-1.4-1.3-2.4-3.3-2.4zm-53.4 12a3.4 3.4 0 0 1-3.4-3.5c0-1.9 1.5-3.4 3.4-3.4s3.4 1.5 3.4 3.4c0 2-1.5 3.5-3.4 3.5zm15.5 0a3.5 3.5 0 0 1-3.5-3.5 3.5 3.5 0 1 1 3.5 3.5zm15.5 0a3.5 3.5 0 1 1-.1-6.9 3.5 3.5 0 0 1 0 6.9zm15.4 0a3.4 3.4 0 0 1-3.4-3.5c0-1.9 1.5-3.4 3.4-3.4s3.5 1.5 3.5 3.4c0 2-1.6 3.5-3.5 3.5zm-56.7-17.2h67l-12.3-12h-42.3l-12.4 12z" fill="#95a8b1"/>
+
+    <defs >
+
+      <path fill="#95a8b1" d="M183-166c-2 75 96 63 162 58v-113c-63-10-160-16-162 55zm-148 4c-1-153 163-182 310-156 2-69-30-99-103-98-49 0-104 8-139 21L84-515c50-14 111-24 175-25 152-2 229 65 229 215v310C426-2 349 12 261 11 129 9 36-30 35-162" id="F"/>
+      <path fill="#95a8b1" d="M774-526C722-346 666-160 599 0H483c-32-100-66-198-93-302-27 104-57 202-90 302H184C118-160 62-347 10-526h157c25 114 52 235 83 344 32-111 63-229 90-344h108c26 114 55 234 87 344 32-109 59-230 84-344h155" id="G"/>
+      <path fill="#95a8b1" d="M64-139c45 18 98 32 157 32 46 0 72-1 75-39-14-53-105-62-152-89-51-30-89-66-91-145-5-167 225-188 368-133l-26 116c-36-12-75-23-125-23-84 0-86 59-30 82 96 39 207 59 204 194-2 116-97 158-224 158C148 14 81-2 39-18" id="H"/>
+      <g id="a">
+        <use transform="scale(.018)" xlink:href="#F"/>
+        <use transform="translate(10) scale(.018)" xlink:href="#G"/>
+        <use transform="translate(24) scale(.018)" xlink:href="#H"/>
+      </g>
+      <path fill="#95a8b1" d="M385-390c-18-12-52-21-82-21-71 0-106 48-106 144 0 113 70 176 188 148v-271zM280-537c44 0 73 9 105 23v-238l149-24v759C472 1 397 13 319 13 143 13 45-85 45-260c0-165 72-277 235-277" id="I"/>
+      <path fill="#95a8b1" d="M280-179c38-107 73-232 103-347h154C478-328 417-155 336 17c-43 91-86 168-218 168-42 1-85-10-113-21L31 45c41 16 112 24 141-7 14-14 26-35 36-60C132-173 63-338 10-526h158c31 117 71 240 112 347" id="J"/>
+      <path fill="#95a8b1" d="M285-411c-21 0-48 2-66 5V0H70v-508c57-16 146-30 224-30 161 0 230 83 230 241V0H375v-279c-2-87-10-129-90-132" id="K"/>
+      <path fill="#95a8b1" d="M497-390c22 111 6 261 11 390H359v-279c-2-83-10-128-82-132-19 0-40 3-58 5V0H70v-508c63-16 136-29 216-30 70-1 115 20 151 49 35-26 95-48 150-49 154-2 210 88 210 241V0H648v-279c4-96-28-148-116-126-14 4-26 9-35 15" id="L"/>
+      <path fill="#95a8b1" d="M304-540c166 0 258 108 258 276 0 170-90 278-258 278S45-95 45-264c0-168 94-276 259-276zm0 426c75 0 106-68 106-150s-31-148-106-148-107 66-107 148 32 150 107 150" id="M"/>
+      <g id="b">
+        <use transform="scale(.018)" xlink:href="#I"/>
+        <use transform="translate(10.6) scale(.018)" xlink:href="#J"/>
+        <use transform="translate(20.4) scale(.018)" xlink:href="#K"/>
+        <use transform="translate(31) scale(.018)" xlink:href="#F"/>
+        <use transform="translate(41) scale(.018)" xlink:href="#L"/>
+        <use transform="translate(56.5) scale(.018)" xlink:href="#M"/>
+      </g>
+      <path fill="#95a8b1" d="M70-498c86-33 237-58 342-19l-25 123c-45-13-116-24-168-8V0H70v-498" id="N"/>
+      <path fill="#95a8b1" d="M323 14C144 14 45-83 45-259c0-170 90-275 252-281 176-6 262 133 239 326H198c8 66 67 100 145 100 51 0 111-11 145-26l20 121C460 2 393 14 323 14zm72-330c13-111-157-138-187-38-4 12-8 25-10 38h197" id="O"/>
+      <path fill="#95a8b1" d="M319 14C139 11 45-85 45-263c0-194 140-304 348-269 24 4 46 12 68 21l-31 119c-29-11-61-20-102-20-89 0-131 62-131 149 0 96 36 150 137 149 40 0 85-8 115-21l21 122c-38 16-94 28-151 27" id="P"/>
+      <path fill="#95a8b1" d="M273 12C125 12 65-67 65-215v-442l149-24v155h179v124H214v185c2 63 16 104 83 103 34 0 71-7 96-17l21 116c-41 16-81 27-141 27" id="Q"/>
+      <g id="c">
+        <use transform="scale(.018)" xlink:href="#N"/>
+        <use transform="translate(7.4) scale(.018)" xlink:href="#O"/>
+        <use transform="translate(18) scale(.018)" xlink:href="#F"/>
+        <use transform="translate(27.9) scale(.018)" xlink:href="#P"/>
+        <use transform="translate(36.9) scale(.018)" xlink:href="#Q"/>
+      </g>
+      <path fill="#95a8b1" d="M219 0H70v-526h149V0zm-75-766c49 0 89 36 89 88s-40 88-89 88-89-36-89-88 40-88 89-88" id="R"/>
+      <path fill="#95a8b1" d="M540-526C484-337 414-152 337 0H213C136-152 65-338 10-526h158c31 116 69 239 109 347 39-108 78-231 109-347h154" id="S"/>
+      <g id="d">
+        <use transform="scale(.018)" xlink:href="#K"/>
+        <use transform="translate(10.6) scale(.018)" xlink:href="#F"/>
+        <use transform="translate(20.6) scale(.018)" xlink:href="#Q"/>
+        <use transform="translate(28.5) scale(.018)" xlink:href="#R"/>
+        <use transform="translate(33.5) scale(.018)" xlink:href="#S"/>
+        <use transform="translate(43.1) scale(.018)" xlink:href="#O"/>
+      </g>
+      <path fill="#95a8b1" d="M375-413c-107-27-178 30-178 133 0 83 34 125 101 125 30 0 58-10 77-20v-238zm-62-125c77 0 150 13 211 30v442c-1 176-89 254-268 254-67 0-134-14-185-31L97 32c47 18 95 30 161 30 84 0 121-38 117-119-31 14-62 22-105 22-148 1-228-95-225-245 3-167 100-258 268-258" id="T"/>
+      <path fill="#95a8b1" d="M219-119c117 28 188-35 188-148 0-96-35-144-106-144-30 0-64 9-82 21v271zm110-418c161 0 230 111 230 274 0 176-97 276-274 276-78 0-153-12-215-30v-735l149-24v262c32-14 66-23 110-23" id="U"/>
+      <g id="e">
+        <use transform="scale(.018)" xlink:href="#T"/>
+        <use transform="translate(10.7) scale(.018)" xlink:href="#F"/>
+        <use transform="translate(20.6) scale(.018)" xlink:href="#Q"/>
+        <use transform="translate(28.6) scale(.018)" xlink:href="#H"/>
+        <use transform="translate(37.4) scale(.018)" xlink:href="#U"/>
+        <use transform="translate(48) scale(.018)" xlink:href="#J"/>
+      </g>
+      <g id="f">
+        <use transform="scale(.018)" xlink:href="#N"/>
+        <use transform="translate(7.4) scale(.018)" xlink:href="#O"/>
+        <use transform="translate(18) scale(.018)" xlink:href="#F"/>
+        <use transform="translate(27.9) scale(.018)" xlink:href="#P"/>
+        <use transform="translate(36.9) scale(.018)" xlink:href="#Q"/>
+      </g>
+      <g id="g">
+        <use transform="scale(.018)" xlink:href="#G"/>
+        <use transform="translate(13.9) scale(.018)" xlink:href="#O"/>
+        <use transform="translate(24.4) scale(.018)" xlink:href="#U"/>
+      </g>
+      <path fill="#95a8b1" d="M304-115c21 0 48-2 66-5v-406h149v508C462-2 373 12 295 12 133 12 65-74 65-233v-293h149v275c2 86 11 133 90 136" id="V"/>
+      <path fill="#95a8b1" d="M288-411c-26 0-50 6-69 11V0H70v-752l149-24v252c20-7 57-14 84-14 157-1 221 86 221 241V0H375v-279c-2-86-10-129-87-132" id="W"/>
+      <g id="h">
+        <use transform="scale(.018)" xlink:href="#F"/>
+        <use transform="translate(10) scale(.018)" xlink:href="#V"/>
+        <use transform="translate(20.6) scale(.018)" xlink:href="#Q"/>
+        <use transform="translate(28.5) scale(.018)" xlink:href="#W"/>
+        <use transform="translate(39.1) scale(.018)" xlink:href="#O"/>
+        <use transform="translate(49.7) scale(.018)" xlink:href="#K"/>
+        <use transform="translate(60.3) scale(.018)" xlink:href="#Q"/>
+        <use transform="translate(68.3) scale(.018)" xlink:href="#R"/>
+        <use transform="translate(73.5) scale(.018)" xlink:href="#P"/>
+        <use transform="translate(82) scale(.018)" xlink:href="#F"/>
+        <use transform="translate(92) scale(.018)" xlink:href="#Q"/>
+        <use transform="translate(100) scale(.018)" xlink:href="#R"/>
+        <use transform="translate(105.2) scale(.018)" xlink:href="#M"/>
+        <use transform="translate(116) scale(.018)" xlink:href="#K"/>
+      </g>
+      <path fill="#95a8b1" d="M465-426c-83 91-177 198-249 302h254V0H35v-88c67-110 156-217 236-314H47v-124h418v100" id="X"/>
+      <g id="i">
+        <use transform="scale(.018)" xlink:href="#F"/>
+        <use transform="translate(10) scale(.018)" xlink:href="#V"/>
+        <use transform="translate(20.6) scale(.018)" xlink:href="#Q"/>
+        <use transform="translate(28.5) scale(.018)" xlink:href="#W"/>
+        <use transform="translate(39.1) scale(.018)" xlink:href="#M"/>
+        <use transform="translate(50) scale(.018)" xlink:href="#N"/>
+        <use transform="translate(57.7) scale(.018)" xlink:href="#R"/>
+        <use transform="translate(62.9) scale(.018)" xlink:href="#X"/>
+        <use transform="translate(71.6) scale(.018)" xlink:href="#F"/>
+        <use transform="translate(81.6) scale(.018)" xlink:href="#Q"/>
+        <use transform="translate(89.5) scale(.018)" xlink:href="#R"/>
+        <use transform="translate(94.8) scale(.018)" xlink:href="#M"/>
+        <use transform="translate(105.7) scale(.018)" xlink:href="#K"/>
+      </g>
+      <path fill="#95a8b1" d="M562-526c-73 84-134 153-214 231 85 81 163 187 221 295H398c-51-81-107-170-179-230V0H70v-752l149-24v440c56-60 114-127 166-190h177" id="Y"/>
+      <path fill="#95a8b1" d="M219-203c-2 61 24 87 82 90L280 10C144 10 70-36 70-173v-579l149-24v573" id="Z"/>
+      <g id="j">
+        <use transform="scale(.018)" xlink:href="#Y"/>
+        <use transform="translate(9.8) scale(.018)" xlink:href="#M"/>
+        <use transform="translate(20.7) scale(.018)" xlink:href="#Q"/>
+        <use transform="translate(28.7) scale(.018)" xlink:href="#Z"/>
+        <use transform="translate(34.4) scale(.018)" xlink:href="#R"/>
+        <use transform="translate(39.6) scale(.018)" xlink:href="#K"/>
+      </g>
+      <path fill="#95a8b1" d="M70-554C56-744 252-822 429-751l-29 119c-23-11-56-18-87-18-75-1-100 46-94 124h184v124H219V0H70v-554" id="aa"/>
+      <g id="k">
+        <use transform="scale(.018)" xlink:href="#H"/>
+        <use transform="translate(8.7) scale(.018)" xlink:href="#G"/>
+        <use transform="translate(22.8) scale(.018)" xlink:href="#R"/>
+        <use transform="translate(28) scale(.018)" xlink:href="#aa"/>
+        <use transform="translate(35.6) scale(.018)" xlink:href="#Q"/>
+      </g>
+      <g id="l">
+        <use transform="scale(.018)" xlink:href="#F"/>
+        <use transform="translate(10) scale(.018)" xlink:href="#G"/>
+        <use transform="translate(24) scale(.018)" xlink:href="#H"/>
+      </g>
+      <path fill="#95a8b1" d="M328-509c-4-113-183-73-237-29L38-647c53-32 118-62 203-62 142 0 236 59 236 195 0 62-40 117-85 138 66 27 110 82 113 170C514 28 217 51 26-24l29-124c74 41 305 74 300-60-3-97-105-98-207-96v-120c90 2 183 3 180-85" id="ab"/>
+      <g id="m">
+        <use transform="scale(.018)" xlink:href="#H"/>
+        <use transform="translate(8.7) scale(.018)" xlink:href="#ab"/>
+      </g>
+      <g id="n">
+        <use transform="scale(.018)" xlink:href="#R"/>
+        <use transform="translate(5.2) scale(.018)" xlink:href="#M"/>
+        <use transform="translate(16.1) scale(.018)" xlink:href="#Q"/>
+      </g>
+      <g id="o">
+        <use transform="scale(.018)" xlink:href="#Z"/>
+        <use transform="translate(6) scale(.018)" xlink:href="#F"/>
+        <use transform="translate(16) scale(.018)" xlink:href="#L"/>
+        <use transform="translate(31.4) scale(.018)" xlink:href="#U"/>
+        <use transform="translate(42.3) scale(.018)" xlink:href="#I"/>
+        <use transform="translate(53.2) scale(.018)" xlink:href="#F"/>
+      </g>
+      <path fill="#95a8b1" d="M219-137c18 12 52 21 82 21 71 0 106-48 106-143 0-113-71-175-188-147v269zm66-401c176 0 274 99 274 275 0 162-70 273-230 273-44 0-78-9-110-23v198H70v-693c62-18 137-30 215-30" id="ac"/>
+      <g id="p">
+        <use transform="scale(.018)" xlink:href="#H"/>
+        <use transform="translate(8.7) scale(.018)" xlink:href="#ac"/>
+        <use transform="translate(19.6) scale(.018)" xlink:href="#F"/>
+      </g>
+      <g id="q">
+        <use transform="scale(.018)" xlink:href="#U"/>
+        <use transform="translate(10.9) scale(.018)" xlink:href="#Z"/>
+        <use transform="translate(16.6) scale(.018)" xlink:href="#M"/>
+        <use transform="translate(27.5) scale(.018)" xlink:href="#T"/>
+      </g>
+      <path fill="#95a8b1" d="M49-361h167v-185h136v185h167v125H352v185H216v-185H49v-125" id="ad"/>
+      <use transform="scale(.018)" xlink:href="#ad" id="r"/>
+      <g id="s">
+        <use transform="scale(.018)" xlink:href="#I"/>
+        <use transform="translate(10.9) scale(.018)" xlink:href="#M"/>
+        <use transform="translate(21.8) scale(.018)" xlink:href="#P"/>
+        <use transform="translate(30.8) scale(.018)" xlink:href="#H"/>
+      </g>
+      <path fill="#95a8b1" d="M385-406c-117-28-188 34-188 147 0 95 35 143 106 143 30 0 64-9 82-21v-269zM275 10C120 11 42-104 45-263c4-174 99-275 274-275 78 0 153 12 215 30v693H385V-13c-32 14-66 23-110 23" id="ae"/>
+      <g id="t">
+        <use transform="scale(.018)" xlink:href="#T"/>
+        <use transform="translate(10.7) scale(.018)" xlink:href="#N"/>
+        <use transform="translate(18.1) scale(.018)" xlink:href="#F"/>
+        <use transform="translate(28) scale(.018)" xlink:href="#ac"/>
+        <use transform="translate(39) scale(.018)" xlink:href="#W"/>
+        <use transform="translate(49.5) scale(.018)" xlink:href="#ae"/>
+        <use transform="translate(60.4) scale(.018)" xlink:href="#Z"/>
+      </g>
+      <g id="u">
+        <use transform="scale(.018)" xlink:href="#L"/>
+        <use transform="translate(15.5) scale(.018)" xlink:href="#ae"/>
+        <use transform="translate(26.4) scale(.018)" xlink:href="#Q"/>
+        <use transform="translate(34.4) scale(.018)" xlink:href="#Q"/>
+      </g>
+      <g id="v">
+        <use transform="scale(.018)" xlink:href="#aa"/>
+        <use transform="translate(7.8) scale(.018)" xlink:href="#R"/>
+        <use transform="translate(13) scale(.018)" xlink:href="#N"/>
+        <use transform="translate(20.6) scale(.018)" xlink:href="#L"/>
+        <use transform="translate(36) scale(.018)" xlink:href="#G"/>
+        <use transform="translate(49.9) scale(.018)" xlink:href="#F"/>
+        <use transform="translate(59.8) scale(.018)" xlink:href="#N"/>
+        <use transform="translate(67.2) scale(.018)" xlink:href="#O"/>
+      </g>
+      <path fill="#95a8b1" d="M628-38C575-8 488 14 396 14 170 14 50-120 50-347c0-295 267-433 542-323 12 5 21 11 26 14l-45 126c-44-23-101-43-171-41-128 4-190 86-190 221 0 139 59 224 198 226 72 0 128-15 175-39" id="af"/>
+      <use transform="scale(.018)" xlink:href="#af" id="w"/>
+      <g id="x">
+        <use transform="scale(.018)" xlink:href="#L"/>
+        <use transform="translate(15.5) scale(.018)" xlink:href="#M"/>
+        <use transform="translate(26.4) scale(.018)" xlink:href="#K"/>
+        <use transform="translate(37) scale(.018)" xlink:href="#T"/>
+        <use transform="translate(47.7) scale(.018)" xlink:href="#M"/>
+        <use transform="translate(58.7) scale(.018)" xlink:href="#M"/>
+        <use transform="translate(69.6) scale(.018)" xlink:href="#H"/>
+        <use transform="translate(78.3) scale(.018)" xlink:href="#O"/>
+      </g>
+      <path fill="#95a8b1" d="M395-572c-128 0-184 94-184 225s55 224 184 224c128 0 184-93 184-224s-55-225-184-225zm0-137c221 0 345 136 345 362 0 227-122 361-345 361C174 14 50-121 50-347c0-224 126-362 345-362" id="ag"/>
+      <path fill="#95a8b1" d="M81-163c48 25 108 46 188 44 62-1 111-12 112-72 0-23-11-42-32-57-53-39-186-63-239-114-33-32-63-73-61-139 5-145 106-205 255-208 84-2 154 22 205 48l-45 123c-41-20-85-38-150-38-76 0-124 32-96 95 68 68 209 75 272 145 33 36 48 78 52 146C554 42 206 52 37-39" id="ah"/>
+      <g id="y">
+        <use transform="scale(.018)" xlink:href="#ag"/>
+        <use transform="translate(14.2) scale(.018)" xlink:href="#ah"/>
+      </g>
+      <g id="z">
+        <use transform="scale(.018)" xlink:href="#F"/>
+        <use transform="translate(10) scale(.018)" xlink:href="#ac"/>
+        <use transform="translate(20.8) scale(.018)" xlink:href="#Y"/>
+      </g>
+      <g id="A">
+        <use transform="scale(.018)" xlink:href="#U"/>
+        <use transform="translate(10.9) scale(.018)" xlink:href="#V"/>
+        <use transform="translate(21.5) scale(.018)" xlink:href="#K"/>
+        <use transform="translate(32) scale(.018)" xlink:href="#I"/>
+        <use transform="translate(43) scale(.018)" xlink:href="#Z"/>
+        <use transform="translate(48.6) scale(.018)" xlink:href="#O"/>
+      </g>
+      <g id="B">
+        <use transform="scale(.018)" xlink:href="#aa"/>
+        <use transform="translate(7.6) scale(.018)" xlink:href="#aa"/>
+        <use transform="translate(15.4) scale(.018)" xlink:href="#R"/>
+      </g>
+      <g id="C">
+        <use transform="scale(.018)" xlink:href="#aa"/>
+        <use transform="translate(7.6) scale(.018)" xlink:href="#V"/>
+        <use transform="translate(18.2) scale(.018)" xlink:href="#K"/>
+        <use transform="translate(28.8) scale(.018)" xlink:href="#P"/>
+        <use transform="translate(37.8) scale(.018)" xlink:href="#Q"/>
+        <use transform="translate(45.8) scale(.018)" xlink:href="#R"/>
+        <use transform="translate(51) scale(.018)" xlink:href="#M"/>
+        <use transform="translate(62) scale(.018)" xlink:href="#K"/>
+        <use transform="translate(72.5) scale(.018)" xlink:href="#H"/>
+      </g>
+      <path fill="#95a8b1" d="M219-536c-15-46-35-94-33-157h130c3 62-18 110-33 157 40-31 84-65 139-80l40 124c-40 18-100 18-159 17 44 30 91 63 120 108l-106 75c-32-36-51-91-66-145-15 54-34 109-66 145L79-367c29-45 76-78 120-108-58 0-118 2-159-17l40-124c55 15 99 49 139 80" id="ai"/>
+      <path fill="#95a8b1" d="M10 0c86-246 171-474 276-693h149C539-473 626-245 711 0H544c-15-49-35-101-51-150H223c-16 49-36 101-51 150H10zm347-536c-31 85-67 173-98 262h197c-31-90-66-177-99-262" id="aj"/>
+      <path fill="#95a8b1" d="M284-709c179 0 250 159 250 361 0 203-71 362-250 362S31-145 34-348c3-199 62-361 250-361zm47 578c70-66 57-275 30-385-12-51-79-90-123-48-71 68-58 276-30 385 13 51 78 90 123 48" id="ak"/>
+      <g id="D">
+        <use transform="scale(.018)" xlink:href="#ai"/>
+        <use transform="translate(7.6) scale(.018)" xlink:href="#aj"/>
+        <use transform="translate(20.6) scale(.018)" xlink:href="#V"/>
+        <use transform="translate(31.2) scale(.018)" xlink:href="#Q"/>
+        <use transform="translate(39.2) scale(.018)" xlink:href="#W"/>
+        <use transform="translate(49.8) scale(.018)" xlink:href="#ak"/>
+      </g>
+      <g id="E">
+        <use transform="scale(.018)" xlink:href="#U"/>
+        <use transform="translate(10.9) scale(.018)" xlink:href="#N"/>
+        <use transform="translate(18.5) scale(.018)" xlink:href="#R"/>
+        <use transform="translate(23.7) scale(.018)" xlink:href="#I"/>
+        <use transform="translate(34.5) scale(.018)" xlink:href="#T"/>
+        <use transform="translate(45.2) scale(.018)" xlink:href="#O"/>
+        <use transform="translate(55.7) scale(.018)" xlink:href="#H"/>
+      </g>
+    </defs>
+
+
+
+    <!-- elements  -->
+    <a id='dynamo' xlink:href="https://docs.aws.amazon.com/amazondynamodb/latest/APIReference/Welcome.html" target="_blank">
+
+      <path  d="M1586 1123.5c0 4.5-26.9 8.2-60 8.2s-60-3.7-60-8.2v-65.6c0-4.6 26.9-8.2 60-8.2s60 3.6 60 8.2z"  stroke-width="2" stroke="#95a8b1" fill="#fff"/>
+      <path class='inner-line' d="M1586 1057.9c0 4.5-26.9 8.2-60 8.2s-60-3.7-60-8.2"  stroke-width="2" stroke="#95a8b1" fill="none"/>
+      <use xlink:href="#a" transform="translate(1509.6 1095.7)"/>
+      <use xlink:href="#b" transform="translate(1492.3 1115.8)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M1586 1123.5c0 4.5-26.9 8.2-60 8.2s-60-3.7-60-8.2v-65.6c0-4.6 26.9-8.2 60-8.2s60 3.6 60 8.2z" fill="none"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M1586 1057.9c0 4.5-26.9 8.2-60 8.2s-60-3.7-60-8.2" fill="none"/>
+
+    </a>
+    <a xlink:href="https://facebook.github.io/react-native/docs/components-and-apis.html" target="_blank">
+      <path d="M793 725.7c0-1.1.9-2 2-2h96a2 2 0 0 1 2 2v56a2 2 0 0 1-2 2h-96a2 2 0 0 1-2-2z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
+      <use xlink:href="#c" transform="translate(820.6 750.3)"/>
+      <use xlink:href="#d" transform="translate(816.2 770.4)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M793 725.7c0-1.1.9-2 2-2h96a2 2 0 0 1 2 2v56a2 2 0 0 1-2 2h-96a2 2 0 0 1-2-2z" fill="none"/>
+    </a>
+    <a xlink:href="https://www.gatsbyjs.org/docs/" target="_blank">
+      <path d="M556.6 518c0-1 .9-2 2-2h96a2 2 0 0 1 2 2v56a2 2 0 0 1-2 2h-96a2 2 0 0 1-2-2z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
+      <use xlink:href="#e" transform="translate(577.7 552.7)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M556.6 518c0-1 .9-2 2-2h96a2 2 0 0 1 2 2v56a2 2 0 0 1-2 2h-96a2 2 0 0 1-2-2z" fill="none"/>
+    </a>
+    <a xlink:href="https://reactjs.org/docs/react-api.html" target="_blank">
+      <path d="M795 518c0-1.1.9-2 2-2h96a2 2 0 0 1 2 2v56a2 2 0 0 1-2 2h-96a2 2 0 0 1-2-2z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
+      <use xlink:href="#f" transform="translate(822.6 542.6)"/>
+      <use xlink:href="#g" transform="translate(827.4 562.8)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M795 518c0-1.1.9-2 2-2h96a2 2 0 0 1 2 2v56a2 2 0 0 1-2 2h-96a2 2 0 0 1-2-2z" fill="none"/>
+    </a>
+    <a xlink:href="https://serverfault.com/questions/57077/what-is-the-difference-between-authentication-and-authorization" target="_blank">
+      <path d="M893.4 351.7c16.4 0 29.6 10.7 29.6 24 0 13.2-13.3 24-29.6 24h-88.8c-16.4 0-29.6-10.8-29.6-24 0-13.3 13.3-24 29.6-24z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
+      <use xlink:href="#h" transform="translate(786.2 382.4)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M893.4 351.7c16.4 0 29.6 10.7 29.6 24 0 13.2-13.3 24-29.6 24h-88.8c-16.4 0-29.6-10.8-29.6-24 0-13.3 13.3-24 29.6-24z" fill="none"/>
+    </a>
+    <a xlink:href="https://serverfault.com/questions/57077/what-is-the-difference-between-authentication-and-authorization" target="_blank">
+      <path d="M1295.4 494.5c16.4 0 29.6 11.3 29.6 25.2 0 13.9-13.3 25.1-29.6 25.1h-88.8c-16.3 0-29.6-11.2-29.6-25.1 0-14 13.3-25.2 29.6-25.2z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
+      <use xlink:href="#i" transform="translate(1193.4 526.7)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M1295.4 494.5c16.4 0 29.6 11.3 29.6 25.2 0 13.9-13.3 25.1-29.6 25.1h-88.8c-16.3 0-29.6-11.2-29.6-25.1 0-14 13.3-25.2 29.6-25.2z" fill="none"/>
+    </a>
+
+    <a xlink:href="https://kotlinlang.org/docs/reference/" target="_blank">
+      <path d="M696 799.3c13.3 10 21.7 10 26.6 10 8 0 18.7-10 26.7-10 5 0 13.3 0 26.7 10v50c-13.4-10-21.7-10-26.7-10-8 0-18.7 10-26.7 10-5 0-13.3 0-26.6-10z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
+      <use xlink:href="#j" transform="translate(711.4 836.5)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M696 799.3c13.3 10 21.7 10 26.6 10 8 0 18.7-10 26.7-10 5 0 13.3 0 26.7 10v50c-13.4-10-21.7-10-26.7-10-8 0-18.7 10-26.7 10-5 0-13.3 0-26.6-10z" fill="none"/>
+    </a>
+    <a xlink:href="https://en.wikipedia.org/wiki/Swift_(programming_language)" target="_blank">
+      <path d="M696 859.7c13.3 10 21.7 10 26.6 10 8 0 18.7-10 26.7-10 5 0 13.3 0 26.7 10v50c-13.4-10-21.7-10-26.7-10-8 0-18.7 10-26.7 10-5 0-13.3 0-26.6-10z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
+      <use xlink:href="#k" transform="translate(714.7 896.9)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M696 859.7c13.3 10 21.7 10 26.6 10 8 0 18.7-10 26.7-10 5 0 13.3 0 26.7 10v50c-13.4-10-21.7-10-26.7-10-8 0-18.7 10-26.7 10-5 0-13.3 0-26.6-10z" fill="none"/>
+    </a>
+    <a xlink:href="https://docs.aws.amazon.com/AmazonS3/latest/API/Welcome.html" target="_blank">
+      <path d="M1595 407.7c0 4.4-26.9 8-60 8s-60-3.6-60-8v-64c0-4.4 26.9-8 60-8s60 3.6 60 8z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
+      <path d="M1595 343.7c0 4.4-26.9 8-60 8s-60-3.6-60-8" stroke="#95a8b1" stroke-width="2" fill="none"/>
+      <use xlink:href="#l" transform="translate(1507 390.4)"/>
+      <use xlink:href="#m" transform="translate(1544 390.4)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M1595 407.7c0 4.4-26.9 8-60 8s-60-3.6-60-8v-64c0-4.4 26.9-8 60-8s60 3.6 60 8z" fill="none"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M1595 343.7c0 4.4-26.9 8-60 8s-60-3.6-60-8" fill="none"/>
+    </a>
+    <a xlink:href="https://docs.aws.amazon.com/iot/latest/apireference/Welcome.html" target="_blank">
+      <path d="M1201 876.7c0-1.1.9-2 2-2h96a2 2 0 0 1 2 2v56a2 2 0 0 1-2 2h-96a2 2 0 0 1-2-2z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
+      <use xlink:href="#a" transform="translate(1234.6 901.3)"/>
+      <use xlink:href="#n" transform="translate(1239 921.4)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M1201 876.7c0-1.1.9-2 2-2h96a2 2 0 0 1 2 2v56a2 2 0 0 1-2 2h-96a2 2 0 0 1-2-2z" fill="none"/>
+    </a>
+    <a xlink:href="https://docs.aws.amazon.com/lambda/latest/dg/API_Reference.html" target="_blank">
+      <path d="M1201 620.7c0-1.1.9-2 2-2h96a2 2 0 0 1 2 2v58a2 2 0 0 1-2 2h-96a2 2 0 0 1-2-2z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
+      <use xlink:href="#a" transform="translate(1234.6 646.3)"/>
+      <use xlink:href="#o" transform="translate(1219.4 666.4)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M1201 620.7c0-1.1.9-2 2-2h96a2 2 0 0 1 2 2v58a2 2 0 0 1-2 2h-96a2 2 0 0 1-2-2z" fill="none"/>
+    </a>
+    <a xlink:href="https://github.com/iot-course/web-app" target="_blank">
+      <path d="M317 421.7h120v56c-20-9.3-32.5-9.3-40-9.3-12 0-28 9.3-40 9.3-7.5 0-20 0-40-9.3z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
+      <use xlink:href="#p" transform="translate(362.2 451.9)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M317 421.7h120v56c-20-9.3-32.5-9.3-40-9.3-12 0-28 9.3-40 9.3-7.5 0-20 0-40-9.3z" fill="none"/>
+    </a>
+    <a xlink:href="https://github.com/iot-course/static-site" target="_blank">
+      <path d="M317 516h120.4v60c-20-10-32.6-10-40.2-10-12 0-28 10-40.1 10-7.5 0-20.1 0-40.1-10z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
+      <use xlink:href="#q" transform="translate(351.1 538.1)"/>
+      <use xlink:href="#r" transform="translate(393.6 538.1)"/>
+      <use xlink:href="#s" transform="translate(357.7 558.3)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M317 516h120.4v60c-20-10-32.6-10-40.2-10-12 0-28 10-40.1 10-7.5 0-20.1 0-40.1-10z" fill="none"/>
+    </a>
+    <a xlink:href="http://facebook.github.io/graphql" target="_blank">
+      <path d="M1025 649.7l30-31h60l30 31-30 31h-60z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
+      <use xlink:href="#t" transform="translate(1052 656.4)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M1025 649.7l30-31h60l30 31-30 31h-60z" fill="none"/>
+    </a>
+    <a xlink:href="http://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html" target="_blank">
+      <path d="M1025 904.7l30-30h60l30 30-30 30h-60z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
+      <use xlink:href="#u" transform="translate(1063.8 911.4)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M1025 904.7l30-30h60l30 30-30 30h-60z" fill="none"/>
+    </a>
+    <a xlink:href="https://github.com/iot-course/firmware" target="_blank">
+      <path d="M317 1035.7h120v56c-20-9.4-32.5-9.4-40-9.4-12 0-28 9.4-40 9.4-7.5 0-20 0-40-9.4z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
+      <use xlink:href="#v" transform="translate(338.1 1065.9)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M317 1035.7h120v56c-20-9.4-32.5-9.4-40-9.4-12 0-28 9.4-40 9.4-7.5 0-20 0-40-9.4z" fill="none"/>
+    </a>
+    <a xlink:href="https://en.wikipedia.org/wiki/Embedded_C" target="_blank">
+      <path d="M655 1129.7c13.3 10 21.7 10 26.6 10 8 0 18.7-10 26.7-10 5 0 13.3 0 26.7 10v50c-13.4-10-21.7-10-26.7-10-8 0-18.7 10-26.7 10-5 0-13.3 0-26.6-10z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
+      <use xlink:href="#w" transform="translate(689.7 1166.9)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M655 1129.7c13.3 10 21.7 10 26.6 10 8 0 18.7-10 26.7-10 5 0 13.3 0 26.7 10v50c-13.4-10-21.7-10-26.7-10-8 0-18.7 10-26.7 10-5 0-13.3 0-26.6-10z" fill="none"/>
+    </a>
+    <a xlink:href="https://mongoose-os.com/docs/reference/api.html" target="_blank">
+      <path d="M783 1033.7c0-1.1.9-2 2-2h120a2 2 0 0 1 2 2v56a2 2 0 0 1-2 2H785a2 2 0 0 1-2-2z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
+      <use xlink:href="#x" transform="translate(800.6 1058.3)"/>
+      <use xlink:href="#y" transform="translate(832.7 1078.4)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M783 1033.7c0-1.1.9-2 2-2h120a2 2 0 0 1 2 2v56a2 2 0 0 1-2 2H785a2 2 0 0 1-2-2z" fill="none"/>
+    </a>
+    <a xlink:href="https://github.com/iot-course/mobile" target="_blank">
+      <path d="M317 723.2h120v60.5c-20-10.1-32.5-10.1-40-10.1-12 0-28 10-40 10-7.5 0-20 0-40-10z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
+      <use xlink:href="#z" transform="translate(354.1 745.3)"/>
+      <use xlink:href="#r" transform="translate(389.7 745.3)"/>
+      <use xlink:href="#A" transform="translate(347.4 765.5)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M317 723.2h120v60.5c-20-10.1-32.5-10.1-40-10.1-12 0-28 10-40 10-7.5 0-20 0-40-10z" fill="none"/>
+    </a>
+    <a xlink:href="https://mongoose-os.com/blog/mjs-a-new-approach-to-embedded-scripting/#fficallingcsdkfunctionsdirectly" target="_blank">
+      <path d="M557 1033.7c0-1.1.9-2 2-2h116a2 2 0 0 1 2 2v56a2 2 0 0 1-2 2H559a2 2 0 0 1-2-2z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
+      <path class='inner-line' d="M569 1031.7v60m96-60v60" stroke="#95a8b1" stroke-width="2" fill="none"/>
+      <use xlink:href="#B" transform="translate(606.7 1058.3)"/>
+      <use xlink:href="#C" transform="translate(576.4 1078.4)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M557 1033.7c0-1.1.9-2 2-2h116a2 2 0 0 1 2 2v56a2 2 0 0 1-2 2H559a2 2 0 0 1-2-2zm12-2v60m96-60v60" fill="none"/>
+    </a>
+    <a xlink:href="https://stripe.com/" target="_blank">
+      <path d="M1251 335.7l60 40-60 40-60-40z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
+      <use xlink:href="#D" transform="translate(1221 382.4)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M1251 335.7l60 40-60 40-60-40z" fill="none"/>
+    </a>
+    <a xlink:href="http://facebook.github.io/react-native/docs/native-modules-android.html" target="_blank">
+      <path d="M554 725.7c0-1.1.9-2 2-2h116a2 2 0 0 1 2 2v56a2 2 0 0 1-2 2H556a2 2 0 0 1-2-2z" stroke="#95a8b1" stroke-width="2" fill="#fff"/>
+      <path class='inner-line' d="M566 723.7v60m96-60v60" stroke="#95a8b1" stroke-width="2" fill="none"/>
+      <use xlink:href="#E" transform="translate(581.8 760.9)"/>
+      <path class="lucid-link lucid-hotspot lucid-overlay-hotspot" d="M554 725.7c0-1.1.9-2 2-2h116a2 2 0 0 1 2 2v56a2 2 0 0 1-2 2H556a2 2 0 0 1-2-2zm12-2v60m96-60v60" fill="none"/>
+    </a>
+
+
+
+
+
+    <!-- connectors -->
+    <path class='connector' id='apk-bridge' d="M553 753.7h-57.5v-.3H438" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='gatsby-react' d="M794 546H657.6" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='spa-react' d="M845 515v-56.3c0-5-4-9-9-9H438" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='blog-gatsby' d="M555.6 546H438.4" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='spa-authentication' d="M774 375.7H511.6c-5 0-9 4-9 9v56c0 5-4 9-9 9H438" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='auth0-authorization' d="M1251 416.9v76.6" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='authentication-auth0' d="M1189.2 375.7H924" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='bridges-react' d="M792 753.7H675" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='reactweb-graphql'  d="M1023.6 649.7H972c-5 0-9-4-9-9V555c0-5-4-9-9-9h-58" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='reactnative-graphql' d="M1023.6 649.7H972c-5 0-9 4-9 9v86c0 5-4 9-9 9h-60" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='authorization-lambda' d="M1251 545.8v71.9" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='reactnative-mqtt' d="M1023.6 904.7H972c-5 0-9-4-9-9v-133c0-5-4-9-9-9h-60" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='mongoose-mqtt' d="M1023.6 904.7H972c-5 0-9 4-9 9v139c0 5-4 9-9 9h-46" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='lambda-s3' d="M1474 375.7h-72c-5 0-9 4-9 9v256c0 5-4 9-9 9h-82" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='lamda-dynamo' d="M1465 1090.7h-63c-5 0-9-4-9-9v-423c0-5-4-9-9-9h-82" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='iot-dynamo' d="M1465 1090.7h-63c-5 0-9-4-9-9v-168c0-5-4-9-9-9h-82" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='graphql-lambda' d="M1200 649.7h-53.6" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='mqtt-iot' d="M1200 904.7h-53.6" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='bridges-kotlin' d="M695 829.3h-72c-5 0-9-4-9-9v-35.6" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='brdges-swift'  d="M695 889.7h-72c-5 0-9-4-9-9v-96" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='ffi-mongoose' d="M782 1061.7H678" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='firmware-ffi' d="M556 1061.7H438" stroke="#95a8b1" stroke-width="2" fill="none"/>
+    <path class='connector' id='ff-C' d="M654 1159.7h-28c-5 0-9-4-9-9v-58" stroke="#95a8b1" stroke-width="2" fill="none"/>
+
+
+
+
+
+
+  </g>
+</svg>
