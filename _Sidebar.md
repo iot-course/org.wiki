@@ -1,8 +1,8 @@
 
-&nbsp; 🏠 &nbsp; [Home](/wiki)
+&nbsp; 🏠 &nbsp; [Home](https://github.com/iot-course/docs/wiki)
 
-&nbsp; 🏗 &nbsp; [Architectural Model](/wiki/Architectural-Model)
+&nbsp; 🏗 &nbsp; [Architectural Model](Architectural-Model)
 
-&nbsp; 💅 &nbsp; [Code Style Guide](/wiki/Code-Style-Guide)
+&nbsp; 💅 &nbsp; [Code Style Guide](Code-Style-Guide)
 
-&nbsp; 🚉 &nbsp; [Onboarding ](/wiki/OnBoarding)
+&nbsp; 🚉 &nbsp; [Onboarding ](OnBoarding)
