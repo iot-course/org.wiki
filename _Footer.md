@@ -1,4 +1,2 @@
 
-<!-- ![](https://goo.gl/uRgTx9)   -->
-<div style="text-align:center"><img height='40px' src="assets/logo.png" /></div>
-<!-- dds -->
+<img height='40px' src='assets/logo.png'/> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [iot-engineering.life](https://iot-engineering.life)
