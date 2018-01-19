@@ -1,6 +1,14 @@
-# Generic Architecture
-![](https://cdn.rawgit.com/wordyallen/662b26268659f70000c1018763731d7b/raw/7f33b4de8af1a7fec22cfcbf89c44a9bd2fa6d8f/arch_legend.svg)
+![](https://goo.gl/uK6LBh)
+
+![](https://goo.gl/S5YBYM)
 
 
+# Generic IoT Architecture
 
-![](https://cdn.rawgit.com/wordyallen/9d7e128aad6f1971f3371b36ac41d78a/raw/f78ad574487a28ff986573e0a8dbf7923a99b834/arch.svg)
+- The above diagram shows a baseline architecture for an IoT product.
+
+- Some products might require more external APIs or may not need a single page applicatio. However, most will need most of the elements diagramed above.
+
+- The deliverable elements correspond to the codebases we will build. We are going to use all of the elements shown here in the course.
+
+- If you right click and open the image in a new tab, you'll be able to click each element and it will take you to either repository or the documentation/specification.
