@@ -1,4 +1,4 @@
-## Grab A Feature 🤔
+## Grabing A Feature 🤔
 
 ## Using Figma 🎨
 
@@ -8,4 +8,4 @@
 
 ## Documenting Your Code 📃
 
-## Submit A Feature 🚀
+## Submiting A Feature 🚀
