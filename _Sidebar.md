@@ -1,3 +1,3 @@
-- [Architectural Model](Architecture)
-- [Code Style Guide](Scalable-IoT-Style-Guide)
-- [Onboarding]()
+- [Architectural Model &nbsp;  🏗](Architecture)
+- [Code Style Guide &nbsp; 💅](Scalable-IoT-Style-Guide)
+- [Onboarding &nbsp; 🚉]()
