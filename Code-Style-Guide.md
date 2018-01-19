@@ -6,10 +6,11 @@
   1. [Arrow Expressions](#arrow-expressions)
   1. [Unecessary Returns](#unecessary-returns)
 
-----
-
 ### II. AWS Lambdas
 ### II. React Components
+
+----
+
 
 ##  <a name="semicolons"/></a> No Semicolons
 >Why? 1. Aesthetics: if you gotta type the same token at the end of each line over and over again, that kinda not dry...  2. Reduce cognitive overhead: Four out five languages I write don't allow it, discourage, or it doesn't matter.  3. Why doesn't it matter in JS ? We use tools that create use automatic semicolon inference/insertion during the transpile process.  Just know the gotchas and you'll be okay.   
