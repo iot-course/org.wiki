@@ -6,6 +6,8 @@
   1. [Arrow Expressions](#arrow-expressions)
   1. [Unecessary Returns](#unecessary-returns)
 
+----
+
 ### II. AWS Lambdas
 ### II. React Components
 
