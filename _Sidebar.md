@@ -1,5 +1,5 @@
 
-&nbsp; 🏠 &nbsp; [Home]()
+&nbsp; 🏠 &nbsp; [Home](/)
 
 &nbsp; 🏗 &nbsp; [Architectural Model](Architectural-Model)
 
