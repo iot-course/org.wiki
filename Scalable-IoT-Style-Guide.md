@@ -1,6 +1,5 @@
 *This style extends Airbnb's Style Guide*
 
------
 ## Table of Contents
 ### I. Javascript
   1. [No Semicolons](#semicolons)
