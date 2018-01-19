@@ -1,5 +1,5 @@
 
-&nbsp; 🏗 &nbsp; [Architectural Model](Architecture)
+&nbsp; 🏗 &nbsp; [Architectural Model](Architectural-Model)
 
 &nbsp; 💅 &nbsp; [Code Style Guide](Code-Style-Guide)
 
