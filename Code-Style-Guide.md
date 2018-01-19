@@ -1,4 +1,4 @@
-*This style extends Airbnb's Style Guide*
+*This guide extends Airbnb's Style Guide*
 
 ## Table of Contents
 ### I. Javascript
