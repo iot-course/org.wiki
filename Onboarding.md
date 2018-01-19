@@ -1,9 +1,9 @@
-## Grab A Feature
+## Grab A Feature 🤔
 
-## Using Figma
+## Using Figma 🎨
 
-## Using Cucumber/Jest
+## Using Cucumber/Jest 🥒
 
-## Documenting Your Code
+## Documenting Your Code 📃
 
-## Submit A Feature
+## Submit A Feature 🚀
