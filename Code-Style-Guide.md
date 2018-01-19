@@ -29,7 +29,7 @@
 
   ```
 ## <a name="arrow-expressions"/></a>Arrow Expressions
-> Choose arrow expressions whenever possible, for the sake of conistency Then when you need contextual  `this` you'll know why and signal to others why.  The `function` keyboard will raise a warning.
+> Choose arrow expressions whenever possible, for the sake of conistency Then when you need contextual  `this` you'll know why and signal to others why.  The `function` keyword will raise a warning.
 
 ```js
 //  😎
