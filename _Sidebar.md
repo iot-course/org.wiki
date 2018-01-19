@@ -1,3 +1,3 @@
-- [Architectural Model](Architecture.md)
+- [Architectural Model](Architecture)
 - [Code Style Guide]()
 - [Onboarding]()
