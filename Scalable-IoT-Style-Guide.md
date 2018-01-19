@@ -1,8 +1,8 @@
-# Scalable IoT  Style Guide
+*This style extends Airbnb's Style Guide*
 
-
+-----
 ## Table of Contents
-### I. JS
+### I. Javascript
   1. [No Semicolons](#semicolons)
   1. [Arrow Expressions](#arrow-expressions)
   1. [Unecessary Returns](#unecessary-returns)
