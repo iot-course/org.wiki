@@ -4,6 +4,7 @@
 ### I. Javascript
   - [No Semicolons](#semicolons)
   - [Arrow Expressions](#arrow-expressions)
+  - [No Promises](#no-promises)
 
 ### II. AWS Lambdas
 ### II. React Components
