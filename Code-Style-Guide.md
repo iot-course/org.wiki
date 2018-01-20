@@ -41,3 +41,19 @@ function rap(){
   return totallyTubular()
 }
 ```
+## <a name="no-promises"/></a>No Promises
+> Please promisify any callback api and then use async await on the corresponding `thenable`.
+
+```js
+//  😎
+const rap = async () =>{
+  const someVal = await someThenable()
+  return someVal
+}
+
+//  😭  Error
+someThenable()
+.then( someVal => rap(someVal) )
+
+
+```
