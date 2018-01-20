@@ -10,4 +10,4 @@
 
 - The deliverable elements correspond to the codebases we will build. We are going to use all of the elements shown here in the course.
 
-- If you right click and open the image in a new tab, you'll be able to click each element and it will take you to either repository or the documentation/specification.
+- If you click on the image above, it will open in a new tab and you'll be able to click each element. It will take you to either our repository or the documentation/specification.
