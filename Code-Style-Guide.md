@@ -1,4 +1,4 @@
->*This guide extends Airbnb's Style Guide*
+>*This guide extends [Airbnb's Style Guide](https://github.com/airbnb/javascript)*
 
 ## Table of Contents
 ### I. Javascript
@@ -21,7 +21,6 @@
 
 
   //  🤔 Warning. I have faith in you'll figure it out
-
   const luke = {}
   const leia = {};
   [luke, leia].forEach((jedi) => {
