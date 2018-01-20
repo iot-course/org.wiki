@@ -1,4 +1,5 @@
 
+[![](https://goo.gl/eKYAqd)](https://goo.gl/eKYAqd)
 <a href="https://goo.gl/eKYAqd"><img width='100%' src='https://goo.gl/eKYAqd' /></a>
 
 # Generic IoT Architecture
