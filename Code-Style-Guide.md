@@ -1,10 +1,9 @@
 >*This guide extends [Airbnb's Style Guide](https://github.com/airbnb/javascript)*
 
-## Table of Contents
+# Table of Contents
 ### I. Javascript
-  1. [No Semicolons](#semicolons)
-  1. [Arrow Expressions](#arrow-expressions)
-  1. [Unecessary Returns](#unecessary-returns)
+  - [No Semicolons](#semicolons)
+  - [Arrow Expressions](#arrow-expressions)
 
 ### II. AWS Lambdas
 ### II. React Components
@@ -39,19 +38,6 @@ const rap = () =>  totallyTubular()
 
 //  🤔 Warning
 function rap(){
-  return totallyTubular()
-}
-```
-
-## <a name="unecessary-returns"/></a>Unecessary Returns
-> If you are adding return before an arrow, then I'm not sure if you like to write the word `return` or maybe you are going to come back one day to add more code but either way its unecessary.
-
-```js
-//  😎
-const tmnt = () =>  totallyTubular()
-
-//  😭 Error  
-const tmnt = () =>  {
   return totallyTubular()
 }
 ```
