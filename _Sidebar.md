@@ -6,3 +6,4 @@
 &nbsp; 💅 &nbsp; [Code Style Guide](Code-Style-Guide)
 
 &nbsp; 🚉 &nbsp; [Developer Onboarding ](Developer-OnBoarding)
+&nbsp; 🎬 &nbsp; [Product Manager Onboarding ](Product-Manager-OnBoarding)
