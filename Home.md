@@ -1,7 +1,7 @@
 ## Course Outline
 ### Table of Contents
 
-** Preamble**
+**Preamble**
   - Prereqs
   - References
   - Definitions and Principles
