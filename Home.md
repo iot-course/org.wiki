@@ -1,6 +1,27 @@
-# Course Outline
+## Course Outline
+### Table of Contents
 
-## Prereqs 🛑
+** Preamble**
+  - Prereqs
+  - References
+  - Definitions and Principles
+  - Core Patterns
+  - What you will learn
+  - What you will NOT learn
+  - Materials Required
+
+
+**Course Sections**
+1. Onboarding Developers
+2. Building IoT Infrastructure
+3. Onboarding the User and their device
+4. Notification System
+5. Web Shop (serverless e-commerce)
+
+----
+
+
+### Prereqs 🛑
 - Intermediate React experience
 - Intermediate Node JS experience
 - AWS Account
@@ -10,52 +31,20 @@
 - Basic knowledge of TDD and BDD
 - Willingness to read documentation and specifications throughout the course
 
-
-## Materials
-  - esp8266
-  - led
-  - breadboard
-  - jumper cables
-
-
-
-## You will learn...
-- Core technical skills like onboarding consumers (connecting device to their local wifi)
-- Fundamental patterns to scale and manage your systems
-- To apply engineering principles to problem solving
-- To work as if you were at an actual IoT company
-- To build APIs for junior JS developers, e.g., bridges for React Native using Kotlin or for the RTOS using C
-
-## You won't learn...
-- To create industrial IoT products using cellular networks
-- Embedded C or swift
-- Analog circuits, electronics, digital signals processing
-
-
-
-### References, APIs, and Specifications
-
-- References
-  - Making Embedded Systems by Elecia White
-  - Real-time Operating Systems by James Cooling
-  - Node JS Design Patterns by Mario Casciaro
-  - Serverless Architectures by Peter Sbarski
-  - React Design Patterns and Best Practices by Michele Bertoli
-
-
-- Specifications
-  - graphql
-  - mqtt
-
-
+### References
+- Making Embedded Systems by Elecia White
+- Real-time Operating Systems by James Cooling
+- Node JS Design Patterns by Mario Casciaro
+- Serverless Architectures by Peter Sbarski
+- React Design Patterns and Best Practices by Michele Bertoli
 
 ### Principles and Definition
 
-Definition of an IoT Product:
+##### Definition of an IoT Product:
 > Sensors or actuators that send and receive data (respectively), usually to a user interface.
 
 
-#### Principles:
+##### Principles:
 
 - Use abstractions when they empower you, not when they slow you down or make you lazy. However, make sure to understand the mechanism behind the abstraction.
 
@@ -64,7 +53,7 @@ Definition of an IoT Product:
     -  Has elegantly solved a critical problem for everyone, while implementing it yourself would add time and effort that creates no benefit to you as an engineer or the product.
 
 
-- Unapologetically Product-Centric: this is why you get paid. Most code (including state management) will be centralized on the front end, to more quickly and efficiently give the customer what they want.
+- Unapologetically Product-Centric: This is why you get paid. Most code (including state management) will be centralized on the front end, in order to more quickly and efficiently give the customer what they want.
 
 - Employ Sandboxing: "A sandbox is a testing environment that isolates untested code changes and outright experimentation from the production environment or repository, in the context of software development including Web development and revision control."
 
@@ -78,80 +67,41 @@ Definition of an IoT Product:
   - Pub/Sub
   - Higher Order Components
 
+### You will learn...
+- Core technical skills like onboarding consumers (connecting device to their local wifi)
+- Fundamental patterns to scale and manage your systems
+- To apply engineering principles to problem solving
+- To work as if you were at an actual IoT company
+- To build APIs for junior JS developers, e.g., bridges for React Native using Kotlin or for the RTOS using C
 
-## 1. Tooling 🛠
+### You won't learn...
+- To create industrial IoT products using cellular networks
+- Advanced Embedded C or any swift
+- Analog circuits, electronics, digital signals processing
 
-### Documentation
-  - static
-    - high-level diagrams
-    - gitflows
-    - code style guide
-    - API Reference
-      - lambdas (jsdocs)
-      - components (react-docgen)
-  - interactive  
-    - cloudcraft
-    - graph-*I*-QL
-    - storybook
 
-### Continuous Integration Workflow
+### Materials
+  - esp8266
+  - led
+  - breadboard
+  - jumper cables
 
-1. Assign yourself a feature
+----
+## Course Sections
 
-  ![](https://i.gyazo.com/45a66ad4a84ddd7884b7f1367bef770b.gif)
+### 1. Developer Onboarding
 
-2. Move the card to the `In Progress` column
+#### TODO
 
-    ![](https://i.gyazo.com/ea2a2a3aa37ecadd2f1d83e6e3adc8c3.gif)
+  - docs  
+    - [ ] cloudcraft
+    - [ ]graph-*I*-QL
+    - [ ] storybook
 
-3. Copy `Feature:...` and `Scenario:...` headings, along with any relevant `When`/`Then`  rules for the repository
+### 2. Building the Infrastructure 👷‍
 
-4. Create and checkout feature branch
-```
-$ git checkout -b my-new-feature-branch master
-```
+### 3. Feature: User Onboarding 🚉
 
-5. Create a `.feature` file in `./tests` repo and paste the feature info
+### 4. Feature: Notification System 🔔
 
-6. Write tests and feature code
-
-7. Push
-```
-$ git push origin my-new-feature-branch
-```
-
-8. Merge
-```
-$ git checkout master
-$ git pull origin master
-$ git merge --no-ff my-feature-branch
-```
-
-9. Delete
-```
- $ git branch -D my-feature-branch
- $ git push origin --delete my-feature-branch
-```
-
-10. Close issue and it will automatically move it to the `Done` column on the kanban board
-
-  ![](https://i.gyazo.com/9e9635db0aee20a2cf664290f3a3b64b.gif)
-
-## 2. Scope and  System Design 🔎
-
-- Static Typing
-  - None on lambdas themselve because of modularity
-  - Strong Type enforcement on graphql API
-  - Use of proptypes for the UI
-
-- System  Architecture
-
-## 3. Building the Infrastructure 👷‍
-
-## 4. Feature: User Onboarding 🚉
-
-## 5. Feature: Notification System 🔔
-
-## 6. Feature: WebShop💰
-
->see the [wiki](https://github.com/iot-course/org/wiki) for more info
+### 5. Feature: WebShop💰
