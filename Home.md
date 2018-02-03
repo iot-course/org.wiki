@@ -2,7 +2,7 @@
 ### Table of Contents
 
 **Preamble**
-  - Prereqs
+  - [Prereqs](#prereqs)
   - References
   - Definitions and Principles
   - Core Patterns
@@ -16,12 +16,12 @@
 2. Building IoT Infrastructure
 3. Onboarding the User and their device
 4. Notification System
-5. Web Shop (serverless e-commerce)
+5. [Web Shop](#web-shop) (serverless e-commerce)
 
 ----
 
+### <a name="prereqs"/> Prereqs 🛑
 
-### Prereqs 🛑
 - Intermediate React experience
 - Intermediate Node JS experience
 - AWS Account
@@ -104,4 +104,4 @@
 
 ### 4. Feature: Notification System 🔔
 
-### 5. Feature: WebShop💰
+### <a name="web-shop"/> 5. Feature: WebShop💰
