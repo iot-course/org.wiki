@@ -3,7 +3,7 @@
 ```feature
 Feature: <insert simple feature verb statement, such as, 'On Boarding',  'Purchasing', 'Upgrading Account
 
-  Scenario: User is <insert: 'unregistered', 'registered', 'logged in', 'logged out', 'upgraded to'> and  
+  Scenario: User is <insert: 'unregistered', 'registered', 'logged in', 'logged out', 'upgraded to'> and ...
 
     # repeat this block for every interaction on the mockup
     When user <insert: 'presses', 'types', 'swipes', 'hovers'> ...
