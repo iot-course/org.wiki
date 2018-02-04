@@ -1,7 +1,9 @@
 
-📄 &nbsp; [Course Outline](https://github.com/iot-course/docs/wiki)
+🏠 &nbsp; [Home](https://github.com/iot-course/docs/wiki)
 
-🏗 &nbsp; [Architectural Model](Architectural-Model)
+📄 &nbsp; [Course Info](Course-Info)
+
+🏗 &nbsp; [System Diagram](System-Diagram)
 
 💅 &nbsp; [Code Style Guide](Code-Style-Guide)
 
