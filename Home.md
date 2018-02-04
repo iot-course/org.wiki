@@ -1,5 +1,3 @@
-![](https://goo.gl/RgMExx)
-
 ### Course at a glance:
 
 #### Stuff you should know before you start
