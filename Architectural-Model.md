@@ -1,5 +1,5 @@
 
-[![](https://goo.gl/eKYAqd)](https://goo.gl/eKYAqd)
+![](https://goo.gl/bXHQFK)
 
 # Generic IoT Architecture
 
