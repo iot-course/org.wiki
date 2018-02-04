@@ -17,4 +17,4 @@
 4. Build an IoT Notification System
 4. Convert a React-Native to React-DOM app
 5. Build a Serverless Web Shop
-5. Deployment an Iot Product
+5. Deploy an IoT Product 
