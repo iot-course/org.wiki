@@ -19,5 +19,3 @@
 4. Convert a React-Native to React-DOM app with `react-native-web`
 5. Build a Serverless Web Shop
 5. Deploy an IoT Product
-
-</br></br></br>
