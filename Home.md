@@ -1,6 +1,4 @@
-
-# <img src=https://goo.gl/3obfh3 />
-
+![](https://goo.gl/bKn8sr)
 
 ## What should you know to take this course?
 - [Prereqs](Course-Info#prereqs)
