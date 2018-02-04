@@ -98,7 +98,7 @@
 
   - docs  
     - [ ] cloudcraft
-    - [ ]graph-*I*-QL
+    - [ ] graph-*I*-QL
     - [ ] storybook
 
 <a name="building-infrastructure"></a>
