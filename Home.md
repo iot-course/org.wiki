@@ -1,4 +1,4 @@
-#### Stuff you should know before you start
+### Stuff you should know before you start
 - [Prereqs](Course-Info#prereqs)
 - [References](Course-Info#references)
 - [Definitions and Principles](Course-Info#principles-definitions)
@@ -8,7 +8,7 @@
 - [Materials Required](Course-Info#materials-required)
 
 
-#### Video Course Sections
+### Video Course Sections
 1. Onboarding New Developers
 2. Building IoT Infrastructure
 3. **Feature**: Onboarding the user and their device
