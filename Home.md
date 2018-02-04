@@ -1,4 +1,4 @@
-### Course at a glance:
+## Course at a glance:
 
 #### Stuff you should know before you start
 - [Prereqs](Course-Info#prereqs)
