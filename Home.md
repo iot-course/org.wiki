@@ -25,6 +25,7 @@
 - Intermediate React experience
 - Intermediate Node JS experience
 - AWS Account
+- React-Native Tooling for Android
 - Basic knowledge of electronics and circuits
 - Basic knowledge of  GraphQL
 - Basic knowledge of git and continuous integration
