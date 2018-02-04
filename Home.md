@@ -89,9 +89,10 @@
   - breadboard
   - jumper cables
 
-
-
 <br/>
+
+---
+
 ## Course Sections
 
 <a name="developer-onboarding"></a>
