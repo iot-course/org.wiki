@@ -3,13 +3,13 @@
 ## Course at a glance:
 
 #### Stuff you should know before you start
-- [Prereqs](#prereqs)
-- [References](#references)
-- [Definitions and Principles](#principles-definitions)
-- [Core Patterns](#core-patterns)
-- [What you will learn](#will-learn)
-- [What you will NOT learn](#not-learn)
-- [Materials Required](#materials-required)
+- [Prereqs](Course-Info#prereqs)
+- [References](Course-Info#references)
+- [Definitions and Principles](Course-Info#principles-definitions)
+- [Core Patterns](Course-Info#core-patterns)
+- [What you will learn](Course-Info#will-learn)
+- [What you will NOT learn](Course-Info#not-learn)
+- [Materials Required](Course-Info#materials-required)
 
 
 #### Video Course Sections
