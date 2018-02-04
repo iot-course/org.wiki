@@ -1,4 +1,3 @@
-</br>
 
 ![](https://goo.gl/3obfh3)
 
