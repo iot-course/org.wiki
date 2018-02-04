@@ -46,12 +46,15 @@
 
 - Architect a system so that junior developers can contribute largest percentage of the codebase possible.
 
+<br/>
 
 <a name="core-patterns"></a>
 ## Core Patterns
   - Facade
   - Pub/Sub
   - Higher Order Components
+
+<br/>
 
 <a name="will-learn"></a>
 ## You will learn...
@@ -61,11 +64,15 @@
 - To work as if you were at an actual IoT company
 - To build APIs for junior JS developers, e.g., bridges for React Native using Kotlin or for the RTOS using C
 
+<br/>
+
 <a name="not-learn"></a>
 ## You won't learn...
 - To create industrial IoT products using cellular networks
 - Advanced Embedded C or any swift
 - Analog circuits, electronics, digital signals processing
+
+<br/>
 
 <a name="materials-required"></a>
 ## Materials Required
