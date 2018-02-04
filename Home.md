@@ -1,5 +1,5 @@
-
-![](https://goo.gl/3obfh3)
+</br>
+<img src=https://goo.gl/3obfh3 />
 
 
 ## What should you know to take this course?
