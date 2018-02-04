@@ -10,11 +10,12 @@
 - [Materials Required](Course-Info#materials-required)
 
 
-## What is offered?
-1. Build Tools to onboard new developers
-2. Build IoT Infrastructure
-3. Onboard the user and their device using React-Native bridges
+## What are you going to do in this course?
+1. Learn tools to automate new developer onboarding
+2. Build APIs for junior js developers
+2. Build IoT infrastructure
+3. Onboard new users and their IoT device using React-Native bridges and Kotlin
 4. Build an IoT Notification System
-4. Convert a React-Native to React-DOM app
+4. Convert a React-Native to React-DOM app with `react-native-web`
 5. Build a Serverless Web Shop
-5. Deploy an IoT Product 
+5. Deploy an IoT Product
