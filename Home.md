@@ -1,5 +1,9 @@
-![](https://goo.gl/jzSq3J)
 </br>
+
+![](https://goo.gl/kY9cRs)
+
+</br>
+
 ## What should you know to take this course?
 - [Prereqs](Course-Info#prereqs)
 - [References](Course-Info#references)
