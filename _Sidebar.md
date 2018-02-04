@@ -1,5 +1,5 @@
 
-🏠 &nbsp; [Home](https://github.com/iot-course/docs/wiki)
+📄 &nbsp; [Course Outline](https://github.com/iot-course/docs/wiki)
 
 🏗 &nbsp; [Architectural Model](Architectural-Model)
 
