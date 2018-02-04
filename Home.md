@@ -93,6 +93,8 @@
 
 ---
 
+<br/>
+
 ## Video Course Sections
 
 <a name="developer-onboarding"></a>
