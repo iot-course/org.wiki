@@ -4,18 +4,18 @@
 **Preamble**
   - [Prereqs](#prereqs)
   - [References](#references)
-  - [Definitions and Principles](#principles-defs)
+  - [Definitions and Principles](#principles-definitions)
   - [Core Patterns](#core-patterns)
-  - What you will learn
-  - What you will NOT learn
-  - Materials Required
+  - [What you will learn](#will-learn)
+  - [What you will NOT learn](#not-learn)
+  - [Materials Required](#materials-required)
 
 
 **Course Sections**
 1. [Onboarding Developers](#developer-onboarding)
 2. [Building IoT Infrastructure](#building-infrastructure)
 3. [Onboarding the user and their device](user-onboarding)
-4. Notification System
+4. [Notification System](#notifcation-system)
 5. [Web Shop](#web-shop) (serverless e-commerce)
 
 ----
@@ -39,7 +39,7 @@
 - Serverless Architectures by Peter Sbarski
 - React Design Patterns and Best Practices by Michele Bertoli
 
-<a name="principles-defs"></a>
+<a name="principles-definitions"></a>
 ### Principles and Definition
 
 ##### Definition of an IoT Product:
@@ -62,13 +62,13 @@
 - Architect a system so that junior developers can contribute largest percentage of the codebase possible.
 
 
-
-
+<a name="core-patterns"></a>
 ### Core Patterns
   - Facade
   - Pub/Sub
   - Higher Order Components
 
+<a name="will-learn"></a>
 ### You will learn...
 - Core technical skills like onboarding consumers (connecting device to their local wifi)
 - Fundamental patterns to scale and manage your systems
@@ -76,13 +76,14 @@
 - To work as if you were at an actual IoT company
 - To build APIs for junior JS developers, e.g., bridges for React Native using Kotlin or for the RTOS using C
 
+<a name="not-learn"></a>
 ### You won't learn...
 - To create industrial IoT products using cellular networks
 - Advanced Embedded C or any swift
 - Analog circuits, electronics, digital signals processing
 
-
-### Materials
+<a name="materials-required"></a>
+### Materials Required
   - esp8266
   - led
   - breadboard
@@ -110,6 +111,8 @@
 <a name="notification-system"></a>
 ### 4. Feature: Notification System 🔔
 
-
 <a name="web-shop"></a>
 ### 5. Feature: WebShop💰
+
+<a name="deployment"></a>
+### 6. Feature: Deployment 🚀
