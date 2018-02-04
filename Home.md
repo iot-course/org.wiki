@@ -1,3 +1,4 @@
+![](https://goo.gl/N1fqHY)
 ### Stuff you should know before you start
 - [Prereqs](Course-Info#prereqs)
 - [References](Course-Info#references)
