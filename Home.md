@@ -1,5 +1,6 @@
-![](https://goo.gl/N1fqHY)
-### Stuff you should know before you start
+![](https://goo.gl/kY9cRs)
+</br>
+## What should you know to take this course?
 - [Prereqs](Course-Info#prereqs)
 - [References](Course-Info#references)
 - [Definitions and Principles](Course-Info#principles-definitions)
@@ -9,7 +10,7 @@
 - [Materials Required](Course-Info#materials-required)
 
 
-### Video Course Sections
+## What is offered?
 1. Onboarding New Developers
 2. Building IoT Infrastructure
 3. **Feature**: Onboarding the user and their device
