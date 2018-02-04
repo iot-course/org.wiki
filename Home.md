@@ -1,10 +1,7 @@
 </br>
 
-![](https://goo.gl/kY9cRs)
+![](https://goo.gl/3obfh3)
 
-</br>
-
-</br>
 
 ## What should you know to take this course?
 - [Prereqs](Course-Info#prereqs)
