@@ -27,8 +27,12 @@ $ git checkout -b my-new-feature-branch master
 
 ## IV. Documenting Your Code ✏️
 ### Documenting a Component:
+  - generate markdown
+  - add it to storybook
 ### Documenting a Lambda:
-
+  - generate markdown
+  - test on graphiql
+  - make sure its updated on cloudcraft
 ## V. Submitting A Feature 🚀
 
 1. Push
