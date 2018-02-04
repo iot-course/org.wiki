@@ -3,23 +3,23 @@
 
 **Preamble**
   - [Prereqs](#prereqs)
-  - [References]
-  - Definitions and Principles
-  - Core Patterns
+  - [References](#references)
+  - [Definitions and Principles](#principles-defs)
+  - [Core Patterns](#core-patterns)
   - What you will learn
   - What you will NOT learn
   - Materials Required
 
 
 **Course Sections**
-1. Onboarding Developers
-2. Building IoT Infrastructure
-3. Onboarding the user and their device
+1. [Onboarding Developers](#developer-onboarding)
+2. [Building IoT Infrastructure](#building-infrastructure)
+3. [Onboarding the user and their device](user-onboarding)
 4. Notification System
 5. [Web Shop](#web-shop) (serverless e-commerce)
 
 ----
-<a name="prereqs"/>
+<a name="prereqs"></a>
 ### Prereqs 🛑
 
 - Intermediate React experience
@@ -31,6 +31,7 @@
 - Basic knowledge of TDD and BDD
 - Willingness to read documentation and specifications throughout the course
 
+<a name="references"></a>
 ### References
 - Making Embedded Systems by Elecia White
 - Real-time Operating Systems by James Cooling
@@ -38,6 +39,7 @@
 - Serverless Architectures by Peter Sbarski
 - React Design Patterns and Best Practices by Michele Bertoli
 
+<a name="principles-defs"></a>
 ### Principles and Definition
 
 ##### Definition of an IoT Product:
@@ -89,6 +91,7 @@
 ----
 ## Course Sections
 
+<a name="developer-onboarding"></a>
 ### 1. Developer Onboarding
 
 #### TODO
@@ -98,10 +101,13 @@
     - [ ]graph-*I*-QL
     - [ ] storybook
 
+<a name="building-infrastructure"></a>
 ### 2. Building the Infrastructure 👷‍
 
+<a name="user-onboarding"></a>
 ### 3. Feature: User Onboarding 🚉
 
+<a name="notification-system"></a>
 ### 4. Feature: Notification System 🔔
 
 
