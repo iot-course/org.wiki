@@ -11,7 +11,7 @@
   - [Materials Required](#materials-required)
 
 
-**Course Sections**
+**Video Course Sections**
 1. [Onboarding Developers](#developer-onboarding)
 2. [Building IoT Infrastructure](#building-infrastructure)
 3. [Onboarding the user and their device](user-onboarding)
@@ -93,17 +93,10 @@
 
 ---
 
-## Course Sections
+## Video Course Sections
 
 <a name="developer-onboarding"></a>
 ### 1. Developer Onboarding
-
-#### TODO
-
-  - docs  
-    - [ ] cloudcraft
-    - [ ] graph-*I*-QL
-    - [ ] storybook
 
 <a name="building-infrastructure"></a>
 ### 2. Building the Infrastructure 👷‍
