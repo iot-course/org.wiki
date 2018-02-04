@@ -47,6 +47,7 @@
 - Architect a system so that junior developers can contribute largest percentage of the codebase possible.
 
 <br/>
+
 <a name="core-patterns"></a>
 ## Core Patterns 🌈
   - Facade
