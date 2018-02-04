@@ -11,10 +11,10 @@
 
 
 ## What is offered?
-1. Onboarding New Developers
-2. Building IoT Infrastructure
-3. Onboarding the user and their device using React-Native bridges
-4. Build and IoT Notification System
+1. Build Tools to onboard new developers
+2. Build IoT Infrastructure
+3. Onboard the user and their device using React-Native bridges
+4. Build an IoT Notification System
 4. Convert a React-Native to React-DOM app
 5. Build a Serverless Web Shop
 5. Deployment an Iot Product
