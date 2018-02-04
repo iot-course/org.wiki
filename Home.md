@@ -114,4 +114,6 @@
 ### 5. Feature: WebShop💰
 
 <a name="deployment"></a>
-### 6. Feature: Deployment 🚀
+### 6. Deployment 🚀
+
+<br/><br/>
