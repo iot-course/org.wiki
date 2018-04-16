@@ -16,6 +16,7 @@
 2. Build IoT infrastructure
 3. Onboard new users and their IoT device using React-Native bridges and Kotlin
 4. Build an IoT Notification System
+4. Build Alexa Skills Using Lambda
 4. Convert a React-Native to React-DOM app with `react-native-web`
 5. Build a Serverless Web Shop
 5. Deploy an IoT Product
