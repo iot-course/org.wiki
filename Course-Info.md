@@ -52,7 +52,7 @@
 ## Core Patterns 🌈
   - Facade
   - Pub/Sub
-  - Higher Order Components
+  - React Render Prop
 
 <br/>
 
